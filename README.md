@@ -5,6 +5,8 @@
 
 An ADHD-friendly visual calendar tool. Events are balloons floating above a conveyor belt timeline — the further up, the later in the day. Color tells you what kind of task it is. Pulse speed tells you how urgent it is.
 
+> **Status:** an earlier project, superseded by the [cockpit](https://github.com/JaredMAllison/cockpit)'s day map. Kept as a working example of canvas rendering.
+
 ## Concept
 
 - **Balloons** = events/tasks, tethered to the belt by strings
