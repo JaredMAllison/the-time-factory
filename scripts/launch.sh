@@ -8,7 +8,7 @@ set -e
 PORT="${1:-3000}"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
-CANONICAL="/home/jared/the-time-factory"
+CANONICAL="/home/operator/the-time-factory"
 
 if [ ! -d "$ROOT/node_modules" ]; then
   if [ "$ROOT" != "$CANONICAL" ] && [ -d "$CANONICAL/node_modules" ]; then

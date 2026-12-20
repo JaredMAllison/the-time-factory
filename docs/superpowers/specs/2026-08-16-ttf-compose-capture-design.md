@@ -168,7 +168,7 @@ TTF is Node + Express + `better-sqlite3` with Vitest. Tests set `process.env.DB_
 - Description containing newlines → collapsed to a single-line entry, nothing dropped
 - `GET /api/events` returns `captured_at` on every event and `uncaptured_count` on the collection — the contract three separate renderers depend on
 
-⚠️ **Never point `capture_url` at the real vault in tests.** Use a stub HTTP server on an ephemeral port. Writing into `/home/jared/Documents/Obsidian/` from a test is itself a defect.
+⚠️ **Never point `capture_url` at the real vault in tests.** Use a stub HTTP server on an ephemeral port. Writing into `/home/operator/Documents/Obsidian/` from a test is itself a defect.
 
 ## Out of scope — named so they are not forgotten
 
